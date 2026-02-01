@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LORZO | Clothing Brand</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; }
+    body { background: #f7f7f7; color: #111; }
+    header { background: #000; color: #fff; padding: 20px 40px; display: flex; justify-content: space-between; align-items: center; }
+    header h1 { letter-spacing: 3px; }
+    nav a { color: #fff; margin-left: 20px; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+
+    .hero { background: url('https://images.unsplash.com/photo-1521334884684-d80222895322') center/cover no-repeat; height: 80vh; display: flex; align-items: center; justify-content: center; }
+    .hero h2 { background: rgba(0,0,0,0.6); color: #fff; padding: 30px 50px; font-size: 40px; letter-spacing: 4px; }
+
+    section { padding: 60px 40px; max-width: 1200px; margin: auto; }
+    section h3 { text-align: center; margin-bottom: 40px; font-size: 32px; }
+
+    .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+    .card { background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+    .card img { width: 100%; height: 300px; object-fit: cover; }
+    .card .info { padding: 20px; }
+    .card .info h4 { margin-bottom: 10px; }
+    .card .info p { color: #555; }
+
+    .about { text-align: center; line-height: 1.8; }
+
+    footer { background: #000; color: #fff; padding: 30px; text-align: center; margin-top: 60px; }
+    footer p { margin-bottom: 10px; }
+
+    @media (max-width: 600px) {
+      .hero h2 { font-size: 26px; text-align: center; }
+      header { flex-direction: column; }
+      nav { margin-top: 10px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>LORZO</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero" id="home">
+    <h2>URBAN STYLE · LORZO</h2>
+  </div>
+
+  <section id="products">
+    <h3>Our Collection</h3>
+    <div class="products">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f" alt="T-shirt" />
+        <div class="info">
+          <h4>LORZO T-Shirt</h4>
+          <p>Premium cotton streetwear.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c" alt="Hoodie" />
+        <div class="info">
+          <h4>LORZO Hoodie</h4>
+          <p>Comfort & style combined.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1520975922284-4c2c3a1b7c2d" alt="Jacket" />
+        <div class="info">
+          <h4>LORZO Jacket</h4>
+          <p>Modern urban look.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h3>About LORZO</h3>
+    <p>
+      LORZO is a modern clothing brand inspired by street culture and urban fashion.
+      We focus on quality, simplicity, and strong identity.
+    </p>
+  </section>
+
+  <section id="contact" class="about">
+    <h3>Contact Us</h3>
+    <p>Email: contact@lorzo.com</p>
+    <p>Instagram: @lorzo.brand</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 LORZO. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
